@@ -7,9 +7,9 @@
   "main": "build/index.js",
   "types": "build/index.d.ts",
   "scripts": {
-    "dev": "tsc --watch --preserveWatchOutput --sourceMap",
-    "build": "tsc",
-    "build:ts": "yarn build",
+    "dev": "node init && tsc --watch --preserveWatchOutput --sourceMap",
+    "build": "node init && tsc",
+    "build:ts": "node init && yarn build",
     "prepare": "tsc",
     "test:unit": "NODE_ENV=testing c8 --src src --all --check-coverage --100 --reporter text --reporter cobertura -- mocha --reporter dot -r ts-node/register './test/**/*.test.ts'",
     "test": "yarn test:types && yarn test:unit",

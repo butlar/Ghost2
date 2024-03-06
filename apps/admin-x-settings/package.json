@@ -25,9 +25,9 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "dev": "vite build --watch",
-    "dev:start": "vite",
-    "build": "concurrently \"tsc\" \"vite build\"",
+    "dev": "node init && vite build --watch",
+    "dev:start": "node init && vite",
+    "build": "node init && concurrently \"tsc\" \"vite build\"",
     "lint": "yarn run lint:js",
     "lint:js": "eslint --ext .js,.ts,.cjs,.tsx --cache src test",
     "test:unit": "yarn nx build && vitest run",
